@@ -13,5 +13,6 @@ blocks:
 Welcome to the So-uhh wiki!
 
 > [!WARNING]
-> Si encuentras algún bug o error, por favor crea un [GitHub Issue](https://github.com/tu-repo/issues)  
-> o pide ayuda en el canal de soporte en el [Discord](https://discord.gg/tu-discord).
+> The AIT (Adventures In Time) Wiki is currently under a rework / renovation. 
+      Some information might not be up to date and/or innacurate, 
+      we are currently working on it. Thanks for your patience.
